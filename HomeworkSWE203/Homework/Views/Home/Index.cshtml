@@ -1,0 +1,41 @@
+@model List<Homework.Models.Students>
+
+@{
+    ViewBag.Title = "Home";
+}
+<h1>Student Attendance Application</h1>
+<h2>@ViewBag.CourseCode - @ViewBag.CourseName</h2>
+<h3>Date: @ViewBag.Today</h3>
+<p>Signed Students Count: @ViewBag.SignedCount</p>
+
+<table>
+    <thead>
+        <tr><b>Signed Students:</b></tr>
+    </thead>
+    <tbody>
+    @foreach(var student in Model)
+    {
+        <tr>
+            <td>@student.Name</td>
+            <td>@student.Surname</td>       
+        </tr>
+    }
+    </tbody>
+</table>
+<br><br>
+
+@Html.ActionLink(
+"Click to Sign", 
+"Sign", 
+"Students"
+)
+
+<br>
+<br>
+
+@Html.ActionLink(
+"All Students", 
+"Index", 
+"Students"
+)
+

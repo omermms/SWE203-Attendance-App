@@ -1,0 +1,18 @@
+
+@{
+    ViewBag.Title = "Sign Page";
+}
+
+<p>Total number of attendance: @ViewBag.SignedCount</p>
+
+
+@if(ViewBag.Message != null)
+{
+    <p>@ViewBag.Message</p>
+    @Html.ActionLink(
+    "Home Page", 
+    "Index", 
+    "Home"
+    )
+}
+

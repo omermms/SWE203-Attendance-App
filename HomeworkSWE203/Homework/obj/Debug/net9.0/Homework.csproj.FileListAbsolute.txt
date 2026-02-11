@@ -1,0 +1,62 @@
+D:\Web Tasarım\HomeworkSWE203\Homework\bin\Debug\net9.0\appsettings.Development.json
+D:\Web Tasarım\HomeworkSWE203\Homework\bin\Debug\net9.0\appsettings.json
+D:\Web Tasarım\HomeworkSWE203\Homework\bin\Debug\net9.0\Homework.staticwebassets.endpoints.json
+D:\Web Tasarım\HomeworkSWE203\Homework\bin\Debug\net9.0\Homework.exe
+D:\Web Tasarım\HomeworkSWE203\Homework\bin\Debug\net9.0\Homework.deps.json
+D:\Web Tasarım\HomeworkSWE203\Homework\bin\Debug\net9.0\Homework.runtimeconfig.json
+D:\Web Tasarım\HomeworkSWE203\Homework\bin\Debug\net9.0\Homework.dll
+D:\Web Tasarım\HomeworkSWE203\Homework\bin\Debug\net9.0\Homework.pdb
+D:\Web Tasarım\HomeworkSWE203\Homework\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Web Tasarım\HomeworkSWE203\Homework\obj\Debug\net9.0\Homework.GeneratedMSBuildEditorConfig.editorconfig
+D:\Web Tasarım\HomeworkSWE203\Homework\obj\Debug\net9.0\Homework.AssemblyInfoInputs.cache
+D:\Web Tasarım\HomeworkSWE203\Homework\obj\Debug\net9.0\Homework.AssemblyInfo.cs
+D:\Web Tasarım\HomeworkSWE203\Homework\obj\Debug\net9.0\Homework.csproj.CoreCompileInputs.cache
+D:\Web Tasarım\HomeworkSWE203\Homework\obj\Debug\net9.0\Homework.MvcApplicationPartsAssemblyInfo.cache
+D:\Web Tasarım\HomeworkSWE203\Homework\obj\Debug\net9.0\Homework.RazorAssemblyInfo.cache
+D:\Web Tasarım\HomeworkSWE203\Homework\obj\Debug\net9.0\Homework.RazorAssemblyInfo.cs
+D:\Web Tasarım\HomeworkSWE203\Homework\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Web Tasarım\HomeworkSWE203\Homework\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Web Tasarım\HomeworkSWE203\Homework\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Web Tasarım\HomeworkSWE203\Homework\obj\Debug\net9.0\scopedcss\bundle\Homework.styles.css
+D:\Web Tasarım\HomeworkSWE203\Homework\obj\Debug\net9.0\staticwebassets.build.json
+D:\Web Tasarım\HomeworkSWE203\Homework\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Web Tasarım\HomeworkSWE203\Homework\obj\Debug\net9.0\staticwebassets.development.json
+D:\Web Tasarım\HomeworkSWE203\Homework\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Web Tasarım\HomeworkSWE203\Homework\obj\Debug\net9.0\Homework.dll
+D:\Web Tasarım\HomeworkSWE203\Homework\obj\Debug\net9.0\refint\Homework.dll
+D:\Web Tasarım\HomeworkSWE203\Homework\obj\Debug\net9.0\Homework.pdb
+D:\Web Tasarım\HomeworkSWE203\Homework\obj\Debug\net9.0\Homework.genruntimeconfig.cache
+D:\Web Tasarım\HomeworkSWE203\Homework\obj\Debug\net9.0\ref\Homework.dll
+D:\Web Tasarım\HomeworkSWE203\Homework\bin\Debug\net9.0\Homework.staticwebassets.runtime.json
+D:\Web Tasarım\HomeworkSWE203\Homework\obj\Debug\net9.0\compressed\9t0k9erwjy-5qiozje29n.gz
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\bin\Debug\net9.0\appsettings.json
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\bin\Debug\net9.0\Homework.staticwebassets.runtime.json
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\bin\Debug\net9.0\Homework.staticwebassets.endpoints.json
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\bin\Debug\net9.0\Homework.exe
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\bin\Debug\net9.0\Homework.deps.json
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\bin\Debug\net9.0\Homework.runtimeconfig.json
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\bin\Debug\net9.0\Homework.dll
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\bin\Debug\net9.0\Homework.pdb
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\obj\Debug\net9.0\Homework.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\obj\Debug\net9.0\Homework.AssemblyInfoInputs.cache
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\obj\Debug\net9.0\Homework.AssemblyInfo.cs
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\obj\Debug\net9.0\Homework.csproj.CoreCompileInputs.cache
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\obj\Debug\net9.0\Homework.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\obj\Debug\net9.0\Homework.RazorAssemblyInfo.cache
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\obj\Debug\net9.0\Homework.RazorAssemblyInfo.cs
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\obj\Debug\net9.0\scopedcss\bundle\Homework.styles.css
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\obj\Debug\net9.0\compressed\9t0k9erwjy-5qiozje29n.gz
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\obj\Debug\net9.0\Homework.dll
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\obj\Debug\net9.0\refint\Homework.dll
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\obj\Debug\net9.0\Homework.pdb
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\obj\Debug\net9.0\Homework.genruntimeconfig.cache
+C:\Users\omemi\OneDrive\Masaüstü\HomeworkSWE203\HomeworkSWE203\Homework\obj\Debug\net9.0\ref\Homework.dll

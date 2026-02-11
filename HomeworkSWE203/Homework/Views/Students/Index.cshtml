@@ -1,0 +1,32 @@
+@model List<Homework.Models.Students>
+
+@{
+    ViewBag.Title = "All Students";
+}
+
+<h2>List Of All Students </h2>
+
+<table >
+    <thead>
+        <tr><th>Student ID</th><th>Name</th><th>Surname</th><th>Signed</th><th>Details</th></tr>
+    </thead>
+    <tbody>
+    @foreach(var student in Model)
+    {
+        <tr>
+            <td>@student.StudentId</td>
+            <td>@student.Name</td>
+            <td>@student.Surname</td>
+            <td>@(student.Signed ? "True" : "False")</td> 
+            <td>@Html.ActionLink("Details", "Details", new { id = student.StudentId })</td>
+
+        </tr>
+    }
+   
+    </tbody>
+</table>
+<br>
+
+
+ <p>Total number of Students: @ViewBag.TotalStudents</p>
+

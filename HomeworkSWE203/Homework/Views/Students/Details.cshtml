@@ -1,0 +1,21 @@
+@model Homework.Models.Students
+
+@{
+    ViewBag.Title = "Details";
+}
+
+
+@if(Model.Signed)
+{
+    <p><strong>Signed At:</strong> 
+    @Model.SignedAt?.ToString("f")</p>
+}
+else
+{
+    <p>Student signed at : -</p>
+}
+
+
+<p><strong>ID:</strong> @Model.StudentId</p>
+<p><strong>Name:</strong> @Model.Name  @Model.Surname</p>
+

@@ -1,0 +1,39 @@
+/* === Genel Yazı Ayarları === */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 0 ;
+    background-color: #ffffff;
+    color: #333;
+}
+
+/* === Navbar (Header) === */
+header {
+    background-color: #0078D7;
+    color: white;
+    padding: 12px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    width: 100%;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+header nav a:hover {
+    color: #ffeb3b;
+}
+
+main {
+    padding: 20px;
+}
+
+/* === Başlıklar === */
+h1, h2, h3 {
+    margin-top: 20px;
+}
+
